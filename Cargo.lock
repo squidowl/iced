@@ -1257,7 +1257,7 @@ dependencies = [
 [[package]]
 name = "dpi"
 version = "0.1.2"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 
 [[package]]
 name = "dtor"
@@ -6939,7 +6939,7 @@ checksum = "d6bbff5f0aada427a1e5a6da5f1f98158182f26556f345ac9e04d36d0ebed650"
 [[package]]
 name = "winit"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "cfg_aliases",
@@ -6965,7 +6965,7 @@ dependencies = [
 [[package]]
 name = "winit-android"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "android-activity",
  "bitflags 2.13.1",
@@ -6980,7 +6980,7 @@ dependencies = [
 [[package]]
 name = "winit-appkit"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "block2",
@@ -7002,7 +7002,7 @@ dependencies = [
 [[package]]
 name = "winit-common"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "block2",
  "dpi",
@@ -7020,7 +7020,7 @@ dependencies = [
 [[package]]
 name = "winit-core"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "cursor-icon",
@@ -7034,7 +7034,7 @@ dependencies = [
 [[package]]
 name = "winit-orbital"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "dpi",
@@ -7050,7 +7050,7 @@ dependencies = [
 [[package]]
 name = "winit-uikit"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "block2",
@@ -7070,7 +7070,7 @@ dependencies = [
 [[package]]
 name = "winit-wayland"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "calloop",
@@ -7097,7 +7097,7 @@ dependencies = [
 [[package]]
 name = "winit-web"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "atomic-waker",
  "bitflags 2.13.1",
@@ -7119,7 +7119,7 @@ dependencies = [
 [[package]]
 name = "winit-win32"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "cursor-icon",
@@ -7137,7 +7137,7 @@ dependencies = [
 [[package]]
 name = "winit-x11"
 version = "0.31.0-beta.4"
-source = "git+https://github.com/luca020400/winit?rev=34e71477dce4d47127eeb655b1cc0ae2e9395268#34e71477dce4d47127eeb655b1cc0ae2e9395268"
+source = "git+https://github.com/rust-windowing/winit?rev=e1ad70bfed1936fb615d602ade72a617cb9bff4a#e1ad70bfed1936fb615d602ade72a617cb9bff4a"
 dependencies = [
  "bitflags 2.13.1",
  "bytemuck",
